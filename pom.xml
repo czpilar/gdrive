@@ -61,7 +61,7 @@
         <version.commons-lang3>3.22.0</version.commons-lang3>
         <version.google.apis>v3-rev20261106-2.9.2</version.google.apis>
         <version.logback>1.6.8</version.logback>
-        <version.mockito>5.24.0</version.mockito>
+        <version.mockito>5.25.0</version.mockito>
         <version.slf4j>2.0.20</version.slf4j>
         <version.spring>7.1.0</version.spring>
         <version.spring-boot>4.2.0</version.spring-boot>
